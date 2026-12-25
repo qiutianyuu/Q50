@@ -1,9 +1,9 @@
 holding_steps: 60
-max_drawdown: -0.24131470029785287
-sharpe: 0.6721029744823863
+max_drawdown: -0.780450022848552
+sharpe: 0.88414897123317
 threshold_long: 0.7
 threshold_short: 0.3
-total_return: 0.08526833393219906
+total_return: 0.1077373966470757
 total_trades: 17
-win_rate: 0.7647058823529411
+win_rate: 0.7058823529411765
 
